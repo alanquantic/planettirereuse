@@ -14,11 +14,9 @@ export default function Home() {
     <>
       <section className="ptr-hero" id="top" aria-label="Intro">
         <div className="ptr-hero__inner">
-          <h1 className="ptr-hero__title">
-            <span className="ptr-hero__title-line">Planet Tire Reuse</span>
-            <span className="ptr-hero__title-line">LLC: Tire Recycling</span>
-            <span className="ptr-hero__title-line">Redefined</span>
-          </h1>
+          <h3 className="ptr-hero__title">
+            <span className="ptr-hero__title-line">Planet Tire Reuse LLC: Tire Recycling Redefined</span>
+          </h3>
           <h3 className="ptr-hero__subtitle">
             Welcome to Planet Tire Reuse LLC, your go-to global tire recycling partner committed to efficiently exporting
             and processing waste tires for a sustainable future.

@@ -6,7 +6,6 @@
   align-items: center;
   justify-content: center;
   margin: 0;
-  padding: 0 25px;
   background:
     linear-gradient(rgba(48, 121, 93, 0.5), rgba(48, 121, 93, 0.5)),
     url('/images/1.png') center center / cover no-repeat;
@@ -27,21 +26,20 @@
 .ptr-hero__inner {
   width: 100%;
   margin: 0 auto;
+  max-width: 950px;
   text-align: center;
 }
 
 /* Igual que referencia banner: 3 líneas, caps, extra bold, interlineado compacto */
 .ptr-hero__title {
   color: #fff;
-  margin: 0;
   font-family: 'Montserrat', sans-serif;
-  font-size: 4em;
-  line-height: 1.06;
+  line-height: 1.2;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  padding: 50px 0px 25px 0px;
+  padding: 0px 0px 25px 0px;
   text-transform: uppercase;
   font-synthesis: none;
+  font-size: 4.2666666666667rem;
 }
 
 .ptr-hero__title-line {
