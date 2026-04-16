@@ -1,0 +1,147 @@
+/* Misma línea visual que la home (fondo claro, texto #7A7A7A) */
+
+.about-hero {
+  padding: 3rem 1.25rem 2rem;
+  background: #fff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.about-hero__inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-hero__label {
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #30795d;
+}
+
+.about-hero h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.75rem, 4vw, 2.35rem);
+  color: #000;
+}
+
+.about-hero__subtitle {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #7a7a7a;
+  max-width: 42ch;
+  font-weight: 400;
+}
+
+.about-body {
+  padding: 2.5rem 1.25rem 4rem;
+  background: #fff;
+}
+
+.about-body__inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-body__lead {
+  margin: 0 0 1.5rem;
+  font-size: 1.05rem;
+  color: #333;
+  max-width: 70ch;
+  font-weight: 400;
+}
+
+.about-body p {
+  margin: 0 0 1rem;
+  color: #7a7a7a;
+  max-width: 70ch;
+  font-weight: 400;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1.25rem;
+  margin: 2.5rem 0;
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat__value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #30795d;
+  line-height: 1.2;
+}
+
+.stat__label {
+  font-size: 0.85rem;
+  color: #7a7a7a;
+  margin-top: 0.35rem;
+}
+
+.two-col {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+@media (min-width: 720px) {
+  .two-col {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.two-col h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  color: #000;
+}
+
+.two-col p {
+  margin: 0;
+  color: #7a7a7a;
+}
+
+.about-cta {
+  margin-top: 2.5rem;
+  padding: 1.75rem;
+  border-radius: 4px;
+  background: #f4f7f5;
+  border: 1px solid #dde8e2;
+}
+
+.about-cta h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+  color: #000;
+}
+
+.about-cta p {
+  margin: 0 0 1rem;
+  color: #7a7a7a;
+}
+
+.about-cta a {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  border-radius: 3px;
+  border: 1px solid #b6b01b !important;
+  background-color: #b6b01b !important;
+  color: #fff !important;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.about-cta a:hover {
+  filter: brightness(0.95);
+  text-decoration: none;
+}

@@ -1,0 +1,144 @@
+.ptr-skip-link {
+  position: absolute;
+  left: -9999px;
+  z-index: 999999;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  color: #000;
+}
+
+.ptr-skip-link:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}
+
+.ptr-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background-color: #fff;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06);
+}
+
+.ptr-header__inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.ptr-header__brand {
+  flex: 0 1 auto;
+}
+
+.ptr-header__logo {
+  width: auto;
+  max-width: 110px;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .ptr-header__brand {
+    width: 50%;
+  }
+
+  .ptr-header__logo {
+    max-width: 20%;
+  }
+}
+
+.ptr-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+@media (min-width: 768px) {
+  .ptr-header__actions {
+    width: 50%;
+    flex: 0 0 50%;
+  }
+}
+
+/* Botón Contact del header (post-2253: bg #B6B01B, weight 900) */
+.ptr-header__cta.elementor-like-btn,
+.elementor-like-btn {
+  border-top-left-radius: 100px;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+    border-bottom-left-radius: 100px;
+    padding-top: 14px;
+    padding-right: 30px;
+    padding-bottom: 14px;
+    padding-left: 30px;
+    background-color: #B6B01B;
+    font-weight: 900;
+    color: white;
+}
+
+.ptr-header__cta.elementor-like-btn:hover {
+  filter: brightness(0.95);
+  text-decoration: none;
+}
+
+.ptr-site-content {
+  flex: 1;
+}
+
+.ptr-footer__top {
+  background: #fff;
+}
+
+.ptr-footer__inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .ptr-footer__col {
+    width: 50%;
+  }
+
+  .ptr-footer__col--spacer {
+    min-height: 1px;
+  }
+}
+
+.ptr-footer__logo {
+  max-width: 25%;
+  width: auto;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.ptr-footer__text {
+  margin: 0;
+  font-weight: 400;
+  color: #7a7a7a;
+  max-width: 52ch;
+}
+
+.ptr-footer__bottom {
+  background: #fff;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.ptr-footer__inner--center {
+  justify-content: center;
+  text-align: center;
+  padding: 1rem 1.25rem;
+}
+
+.ptr-footer__inner--center p {
+  margin: 0;
+  color: #7a7a7a;
+  font-size: 16px;
+}

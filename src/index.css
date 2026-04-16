@@ -1,0 +1,76 @@
+/* Tipografía global: Montserrat */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #7a7a7a;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Montserrat', sans-serif;
+  color: #000;
+  font-weight: 600;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: #30795d;
+}
+
+a:hover {
+  opacity: 0.9;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+/* Botones globales como en el CSS personalizado de WordPress (wp-custom-css) */
+.ptr-btn,
+button[type='submit'],
+input[type='submit'] {
+  border: 1px solid #b6b01b !important;
+  background-color: #b6b01b !important;
+  color: #fff !important;
+  cursor: pointer;
+}
+
+.ptr-btn:hover,
+button[type='submit']:hover {
+  filter: brightness(0.95);
+}
+
+.ptr-btn:focus-visible,
+button[type='submit']:focus-visible {
+  outline: 2px solid #30795d;
+  outline-offset: 2px;
+}
