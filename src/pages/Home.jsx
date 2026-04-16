@@ -14,6 +14,7 @@ export default function Home() {
     <>
       <section className="ptr-hero" id="top" aria-label="Intro">
         <div className="ptr-hero__inner">
+          <div>
           <h3 className="ptr-hero__title">
             <span className="ptr-hero__title-line">Planet Tire Reuse LLC: Tire Recycling Redefined</span>
           </h3>
@@ -30,6 +31,7 @@ export default function Home() {
                 />
               </svg>
             </a>
+          </div>
           </div>
         </div>
       </section>

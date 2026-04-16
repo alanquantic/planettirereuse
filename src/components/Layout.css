@@ -13,7 +13,6 @@
 }
 
 .ptr-header {
-  position: sticky;
   top: 0;
   z-index: 999;
   background-color: #fff;
@@ -45,7 +44,7 @@
   }
 
   .ptr-header__logo {
-    max-width: 20%;
+    max-width: 20.6%;
   }
 }
 
@@ -78,6 +77,8 @@
     background-color: #B6B01B;
     font-weight: 900;
     color: white;
+    line-height: 1 !important;
+    font-size: 15px;
 }
 
 .ptr-header__cta.elementor-like-btn:hover {
